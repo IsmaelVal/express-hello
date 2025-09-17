@@ -1,0 +1,22 @@
+{
+  "name": "express-hello",
+  "version": "1.0.0",
+  "description": "Actividad 1. Frameworks y herramientas de apoyo web - Express.js equivalente a Spring HelloController",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "test:curl": "node src/test-calls.js"
+  },
+  "keywords": ["express", "node", "postman", "actividad1"],
+  "author": "Ismael V.",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
